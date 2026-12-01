@@ -6,13 +6,13 @@ A public research journal of my work on the [WorldQuant BRAIN](https://platform.
 
 > Everything here is in-sample backtest research (2019–2023, USA equities). Nothing is investment advice. Submitted alphas are governed by the BRAIN User Agreement; the formulas are shared for learning, and no platform data is redistributed.
 
-## Status (as of 2026-12-01, 14:00 HKT)
+## Status (as of 2026-12-02, 00:20 HKT)
 
 | | |
 |---|---|
 | Level | Bronze → next: Silver (5,000) · Gold (10,000) |
 | Submitted / ACTIVE alphas | **5** |
-| Challenge score | 2,000 locked (2026-11-28) · 2026-11-30 (2 alphas) posts 16:00 HKT 12-01 · 2026-12-01: 0 submitted (queued candidate missed the IS bar by 0.01) |
+| Challenge score | 2,000 locked (2026-11-28) · 2026-11-30 (2 alphas) posts 16:00 HKT 12-01 · 2026-12-01: 0 submitted (17 candidates, none cleared both the metrics and the self-correlation gate) |
 | Leaderboard | ~26,647 / 76,921 |
 | Goal | 10,000 points → eligibility for the BRAIN Research Consultant program |
 
