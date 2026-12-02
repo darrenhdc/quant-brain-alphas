@@ -30,3 +30,8 @@ Collected while running ~45 simulations through the BRAIN web UI. All verified u
 15. BRAIN day = EST. 13:00 HKT boundary; scores post at 16:00 HKT.
 16. Compute self-correlation **before** simulating more variants of a family — it is the binding constraint, not Sharpe.
 17. Keep decay at 4 (the first three alphas went out with decay 0).
+18. **Self-correlation detail is only in the API.** The UI shows just "7 PASS / 1 FAIL"; `GET /alphas/{id}/correlations/self` (after Check Submission, allow ~10 s, retry while `records` is empty) lists every prior alpha with its correlation — this is how you learn *which* alpha blocks you and by how much (e.g. 0.7202 vs 0.7).
+19. **A result tab needs "Show test period" before Check Submission appears.** On a freshly opened simulation tab the button is missing/disabled until the test period is shown and the IS figures are rendered.
+20. **Tab label `Simulation N M`:** the second number appears only once the sim has produced an alpha ID. A tab sitting at 15% without it for >10 s is either queued behind the 3-concurrency limit or silently dropped — check the Unsubmitted list before re-running.
+21. **News-derived MATRIX fields are event-sparse.** `news_short_interest` (short shares / shares out) is published on news days only, so `rank()` of it flips daily → 100% turnover, Sharpe ±1. Treat any `news*` field as a vector/event field until proven otherwise.
+22. **Fitness is strictly > 1.0 and the UI rounds.** 0.995 displays as 0.99 or 1.00 and fails either way; leave margin (aim for ≥ 1.05) before Check Submission.
