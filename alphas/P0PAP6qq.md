@@ -15,7 +15,7 @@ rank(ts_backfill(implied_volatility_mean_120, 20) / ts_backfill(parkinson_volati
 
 ## Hypothesis
 
-By 12-03 the book's value budget was exhausted and the non-value skeleton (RR59Pqkn) had no uncorrelated neighbours. An external review of the account pointed at the two option datasets as the only large family never mined beyond implied-volatility level and skew. Two constructions from the option literature were screened:
+By 12-03 the book's value budget was exhausted and the non-value skeleton (RR59Pqkn) had no uncorrelated neighbours. A review of the account's datasets pointed at the two option datasets as the only large family never mined beyond implied-volatility level and skew. Two constructions from the option literature were screened:
 
 1. **Volatility risk premium** (Bali & Hovakimian 2009): the ratio of 120-day ATM implied volatility to 120-day Parkinson (high–low) realized volatility. High IV relative to recent realized vol = expensive options = rich premium; long the name (the literature finds high IV/RV predicts positive returns). Standalone **1.41 / 0.88** at 19.7% turnover (`KPV2GJZj`) — the strongest single leg found in the project, from a dataset with no footprint in the book.
 2. **Call–put implied-volatility spread** (Cremers & Weinbaum 2010; An, Ang, Bali & Cakici 2014): when call IV exceeds put IV, option traders are positioned bullish; the stock tends to outperform. Standalone **1.61 / 0.73** at 25.5% turnover with only 4.3% drawdown (`3qG29266`).
