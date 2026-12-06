@@ -6,20 +6,27 @@ A public research journal of my work on the [WorldQuant BRAIN](https://platform.
 
 > Everything here is in-sample backtest research (2019–2023, USA equities). Nothing is investment advice. Submitted alphas are governed by the BRAIN User Agreement; the formulas are shared for learning, and no platform data is redistributed.
 
-## Status (as of 2026-12-04, 11:15 HKT)
+## Status (as of 2026-12-06)
 
 | | |
 |---|---|
-| Level | Bronze → next: Silver (5,000) · Gold (10,000) |
-| Submitted / ACTIVE alphas | **10** |
-| Challenge score | 4,000 as of 12-02 morning (11-28: 2,000 · 11-30: 2,000) · 2026-12-01: **2 submitted** in the last two hours of the day (23 candidates in the final session after 17 automated ones failed) → posts 16:00 HKT 12-02 |
-| Leaderboard | ~26,647 / 76,921 |
-| Goal | 10,000 points → eligibility for the BRAIN Research Consultant program |
+| Level | 🥇 **GOLD** — achieved 2026-12-04 |
+| Submitted / ACTIVE alphas | **11** |
+| Challenge score | **11,678** (10,000 threshold crossed 2026-12-04) |
+| Leaderboard | **18,516** / 76,921 |
+| Member since | 2026-10-02 |
+| Next | BRAIN Research Consultant interview |
+
+> The alpha that crossed the 10,000 line was
+> [`xAlZ7o3q`](alphas/xAlZ7o3q.md) — call–put implied-vol spread gated on put-call open
+> interest, submitted 2026-12-04. At 16:32 HKT that day the score was 9,857 and Gold needed one
+> qualifying alpha (143 points); this was it.
 
 ## Submitted alphas
 
 | ID | Idea | Sharpe (IS) | Fitness | Turnover | Self-corr | Submitted (EST) |
 |---|---|---|---|---|---|---|
+| [xAlZ7o3q](alphas/xAlZ7o3q.md) | Call–put implied-vol spread, gated on put-call open interest (`trade_when(pcr_oi_270 < 1, ...)`) | ≈1.87 | ≈1.07 | ~60% | — | 2026-12-04 |
 | [legrkV87](alphas/legrkV87.md) | 5-day reversal, gated on above-average volume | 1.58 | 1.15 | 38% | 0.00 (first) | 2026-11-28 |
 | [np63opO3](alphas/np63opO3.md) | Low-leverage premium (`-equity/assets`) | 1.55 | 1.28 | 1.8% | 0.00 | 2026-11-28 |
 | [akRolgLR](alphas/akRolgLR.md) | Operating profitability vs. market cap, 1y time-series rank | 1.42 | 1.06 | 13% | 0.32 | 2026-11-28 |
