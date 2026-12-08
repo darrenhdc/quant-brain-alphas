@@ -16,6 +16,7 @@ A public research journal of my work on the [WorldQuant BRAIN](https://platform.
 | Leaderboard | **18,516** / 76,921 |
 | Member since | 2026-10-02 |
 | Next | BRAIN Research Consultant interview |
+| Research cadence | Daily mining/archiving **paused** as of 2026-12-07 (Gold met); logs and alpha pages are complete through 12-04 |
 
 > The alpha that crossed the 10,000 line was
 > [`xAlZ7o3q`](alphas/xAlZ7o3q.md) — call–put implied-vol spread gated on put-call open
